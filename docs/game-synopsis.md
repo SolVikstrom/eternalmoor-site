@@ -1,20 +1,25 @@
 # Game synopsis — Musings from Eternalmoor / The essence of Yew
 
-Reference document for campaign copy and story tone. Last updated from author notes (2026-08-25).
+Reference document for campaign copy and story tone. Last updated from author notes (2026-12-09).
 
-**Spoiler note for site copy:** Do not reveal that forcing the berry causes weird deformations, or that the Seed blooms only when they truly live as the tree / let it have what it longs for. Do not spell the ghost lock keeper’s poison/hospitality backstory or that Kehan makes his own Looking Jar when he understands his calling (keeper spoiler). Public copy may hint that something at the Keep resists guests and helpers, without naming the ghost or Key Station as the gate.
+**Spoiler note for site copy:** Public The Quest now includes the cat → yew → berry that takes the Lock Keeper (Heather) — that setup is intentional storefront canon. Still avoid over-explaining successor identity spoilers and Key Station as the gate.
 
 ---
 
 ## Current Lock Keep chapter (active)
 
-### Setup
-- Ju and Inky accept Blackbird’s final trial / bargain: exist as a haunted Tree of Life and Death and bring him its Seed of Truth.
-- **Not their first casting:** Blackbird lets them retry until nothing remains to tether to. After a first failure, a fire took their tree; they return hoping a splinter remains. If not, the Backstage stays closed forever.
-- **Public pitch (live):** After a first failure they return once more, hoping the fire that took their tree left a splinter to tether into.
-- **Backstage forever-closed stakes** live on Mission — the Seed (don’t kill the tree in the process), not on the splinter pitch.
-- They arrive tethered to that splinter / broken branch from the tree.
-- The branch lands on Kehan’s narrowboat; Kehan tows them upstream.
+### Public The Quest (live — Dec 2026)
+- The essence of Yew is a choice-driven story game.
+- Lifetimes are opt-in plays; Ju and Inky live as anything presented from within Blackbird’s theatre.
+- As a Lock Keeper’s cat they find belonging (Ju soothed; Inky at home). When the cat life ends, the Lock Keeper plants a yew on their grave; they reincarnate into that tree to keep belonging.
+- Cruel twist: the tree’s berry is used to take the Lock Keeper’s life; Ju and Inky are trapped in a tree that outlives generations.
+- **Mission — the lock:** Help Ju find a worthy successor to carry on Heather’s craft. Expand branches; observe/interact with guests; choices shape the Yew and its mark on the Lock.
+- **Mission — the Yew:** Help Inky rebuild trust in strangers and compassion for self. Navigate poison and shelter — tree of life and death.
+- **Ricochet:** Mind counsel to guests. Haunting → cosy whimsical haven or eerie graveyard of narrowboats.
+
+### Setup (design notes — partly superseded by public pitch above)
+- Older bargain / Seed of Truth / scorched-splinter public pitches are superseded by the Heather / cat / berry setup.
+- Ghost lock keeper + Kehan succession notes below may still inform play; align names with **Heather** where the living keeper is meant.
 
 ### Ghost lock keeper (lore / depth — not on public site)
 - First lock keeper was poisoned by a guest who violated hospitality (tea by his hearth; poison from his own garden yew) while intending to rob him — justified eternal distrust of guest intent.
@@ -61,15 +66,7 @@ Reference document for campaign copy and story tone. Last updated from author no
 - Bargain pitch stays short. Keepers past / undoing mission lines: off public page for now.
 
 ### Quest bumps (public)
-- **Mission — the lock**  
-  Figure out what opens the lock — and get waiting narrowboat guests through.  
-  Young Kehan arrives at a mysterious abandoned lock that won't open, though every mechanism looks sound. Something at the Keep resists every guest — and every helper. Expand the reach of your tree to keep him company from your branches, as he works out what makes the lock open.
-- **Mission — the Seed**  
-  Figure out how to make your tree birth a Seed of Truth.  
-  Tethered to a scorched splinter, once again you take root by the Lock Keepers Cottage. Your choices shape the final form of your Yew-tree, and the mark it leaves on the Lock and its residents — as well as its willingness to deliver a Seed of Truth. Beware that you do not kill the tree in the process, or the Backstage will stay closed forever.
-- **What you tend (or overlook) can ricochet**  
-  The Lock Keep asks much of whoever tends it and whoever seeks passage, and plays both for fools when they fall short. Mind every counsel you offer Kehan and guests looking for guidance.  
-  Your haunting dictates whether the Lock Keep spirals into a cosy whimsical haven — or an eerie graveyard of narrowboats that never made it through.
+- See **Public The Quest (live — Dec 2026)** above.
 
 ### Seed of Truth (design spoiler)
 - Forcing the berry from the tree → odd deformations; no true Seed.
