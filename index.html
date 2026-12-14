@@ -782,6 +782,60 @@
             border-top: 1px solid var(--color-border);
         }
 
+        .heads-up {
+            text-align: left;
+            max-width: 750px;
+            margin: 0 auto 2.25rem;
+        }
+
+        .heads-up h2 {
+            font-family: var(--font-heading);
+            font-size: 1.75rem;
+            font-weight: normal;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            color: var(--color-accent);
+            margin-bottom: 0.85rem;
+        }
+
+        .heads-up p {
+            color: var(--color-dim);
+            font-size: 1.25rem;
+            line-height: 1.55;
+            margin: 0 0 0.85rem;
+        }
+
+        .heads-up-stance {
+            color: var(--color-text);
+            font-size: 1.4rem;
+        }
+
+        .heads-up p a {
+            color: var(--color-highlight);
+            text-decoration: underline;
+            text-underline-offset: 0.15em;
+        }
+
+        .email-list-link {
+            display: inline-block;
+            margin-top: 0.35rem;
+            padding: 0.6rem 1.15rem;
+            border: 1px solid var(--color-highlight);
+            border-radius: 4px;
+            color: var(--color-highlight);
+            font-family: var(--font-heading);
+            font-size: 1.25rem;
+            letter-spacing: 0.6px;
+            text-transform: uppercase;
+            text-decoration: none;
+        }
+
+        .email-list-link:hover,
+        .email-list-link:focus-visible {
+            background: var(--color-highlight);
+            color: var(--color-bg);
+        }
+
         .social-links {
             display: flex;
             justify-content: center;
@@ -1100,6 +1154,14 @@
         </div>
 
 <footer>
+            <section class="heads-up" aria-labelledby="heads-up-heading">
+                <h2 id="heads-up-heading">Get the one heads-up</h2>
+                <p class="heads-up-stance">No newsletters. Ever.</p>
+                <p>For devlogs, lore, and work-in-progress clips, follow along on <a href="https://www.youtube.com/@musings_from_eternalmoor/" target="_blank" rel="noopener noreferrer">YouTube</a> or <a href="https://www.instagram.com/musings-from-eternalmoor" target="_blank" rel="noopener noreferrer">Instagram</a>.</p>
+                <p>Leave your email only if you want a single heads-up when the Steam page goes live, a playable demo drops, or we launch crowdfunding. Zero spam, zero monthly updates.</p>
+                <!-- Replace this href with the email-list URL -->
+                <a class="email-list-link" id="email-list" href="#email-list">Leave your email</a>
+            </section>
             <div class="social-links">
                 <a href="https://www.instagram.com/musings-from-eternalmoor" target="_blank" rel="noopener noreferrer" aria-label="Follow Eternalmoor on Instagram">
                     <svg class="social-icon" viewBox="0 0 24 24">
