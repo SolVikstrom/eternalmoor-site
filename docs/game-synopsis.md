@@ -13,9 +13,8 @@ Reference document for campaign copy and story tone. Last updated from author no
 - Lifetimes are opt-in plays; Ju and Inky live as anything presented from within Blackbird’s theatre.
 - As a Lock Keeper’s cat they find belonging (Ju soothed; Inky at home). When the cat life ends, the Lock Keeper plants a yew on their grave; they reincarnate into that tree to keep belonging.
 - Cruel twist: the tree’s berry is used to take the Lock Keeper’s life; Ju and Inky are trapped in a tree that outlives generations.
-- **Mission — the lock:** Help Ju find a worthy successor to carry on Heather’s craft. Expand branches; observe/interact with guests; choices shape the Yew and its mark on the Lock.
-- **Mission — the Yew:** Help Inky rebuild trust in strangers and compassion for self. Navigate poison and shelter — tree of life and death.
-- **Ricochet:** Mind counsel to guests. Haunting → cosy whimsical haven or eerie graveyard of narrowboats.
+- **Mission — the Yew:** Help Ju and Inky navigate the path necessary to coax a new seed from the tree — rebuilding trust in strangers and compassion for self, tending the tree’s growth, or fending off unexpected threats.
+- **Mission — the Lock:** Help Ju find a worthy successor to carry on Heather’s craft. Mind every counsel offered to guests; what you tend (or overlook) can ricochet. Haunting → cosy whimsical haven or eerie graveyard of narrowboats.
 
 ### Setup (design notes — partly superseded by public pitch above)
 - Older bargain / Seed of Truth / scorched-splinter public pitches are superseded by the Heather / cat / berry setup.
@@ -61,7 +60,7 @@ Reference document for campaign copy and story tone. Last updated from author no
 
 ### Mission / stakes (public)
 - No separate mission list (it repeated the bargain / Seed of Truth).
-- Stakes line: Your haunting dictates whether the Lock Keep spirals into a cosy whimsical haven — or an eerie graveyard of narrowboats that never made it through.
+- Stakes line now lives inside **Mission — the Lock** (with the counsel / ricochet sentence), not as its own card: Your haunting dictates whether the Lock Keep spirals into a cosy whimsical haven — or an eerie graveyard of narrowboats that never made it through.
 - Older variants: "…or dark, gritty tragedy." / "Your haunting steers the Lock Keep toward whimsy or tragedy."
 - Bargain pitch stays short. Keepers past / undoing mission lines: off public page for now.
 
