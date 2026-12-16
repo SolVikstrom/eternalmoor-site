@@ -14,7 +14,7 @@ Reference document for campaign copy and story tone. Last updated from author no
 - As a Lock Keeper’s cat they find belonging (Ju soothed; Inky at home). When the cat life ends, the Lock Keeper plants a yew on their grave; they reincarnate into that tree to keep belonging.
 - Cruel twist: the tree’s berry is used to take the Lock Keeper’s life; Ju and Inky are trapped in a tree that outlives generations.
 - **Mission — the Yew:** Help Ju and Inky navigate the path necessary to coax a new seed from the tree — rebuilding trust in strangers and compassion for self, tending the tree’s growth, or fending off unexpected threats.
-- **Mission — the Lock:** When young Kit arrives seeking passage downstream, the abandoned gates refuse to yield to muscle or mechanics alone. Unlock the Silent Gates from Heather’s journal and Ju and Inky’s memories as Heather’s cat. Choice-driven counsel by the hearth. Opt-in seasonal craft through the year along the cut. A single-location world: lock, cottage, garden, and yew canopy. Counsel ricochets; haunting → cosy whimsical haven or eerie graveyard of narrowboats.
+- **Mission — the Lock:** When young Kit arrives seeking passage downstream, the abandoned gates refuse to yield to muscle or mechanics alone. Unlock the Silent Gates from Heather’s journal and Ju and Inky’s memories as Heather’s cat. Choice-driven counsel by the hearth. Opt-in seasonal craft through the year along the cut. Counsel ricochets; haunting → cosy whimsical haven or eerie graveyard of narrowboats.
 
 ### Setup (design notes — partly superseded by public pitch above)
 - Older bargain / Seed of Truth / scorched-splinter public pitches are superseded by the Heather / cat / berry setup.
