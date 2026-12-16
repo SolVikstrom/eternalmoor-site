@@ -201,6 +201,30 @@
         .quest-highlight-desc + .quest-highlight-desc {
             margin-top: 0.65rem;
         }
+
+        .quest-points {
+            list-style: none;
+            margin: 0.85rem 0;
+            padding: 0;
+            display: flex;
+            flex-direction: column;
+            gap: 0.75rem;
+        }
+
+        .quest-points li {
+            padding-left: 0.85rem;
+            border-left: 2px solid var(--color-border);
+        }
+
+        .quest-point-name {
+            display: block;
+            font-family: var(--font-heading);
+            font-size: 1.15rem;
+            letter-spacing: 0.4px;
+            color: var(--color-accent);
+            text-transform: uppercase;
+            margin-bottom: 0.2rem;
+        }
         .grid-placeholders {
             display: grid;
             grid-template-columns: 1fr 1fr;
@@ -965,7 +989,25 @@
                     </li>
                     <li>
                         <strong>Mission — the Lock</strong>
-                        <p class="quest-highlight-desc">Help <span class="highlight">Ju</span> find a worthy successor to carry on <span class="highlight">Heather</span>'s craft.</p>
+                        <p class="quest-highlight-desc">When young <span class="highlight">Kit</span> arrives seeking passage downstream, the abandoned gates refuse to yield to muscle or mechanics alone.</p>
+                        <ul class="quest-points">
+                            <li>
+                                <span class="quest-point-name">Unlock the Silent Gates</span>
+                                <p class="quest-highlight-desc">Figure out how to get the lock turning again, drawing knowledge from <span class="highlight">Heather</span>'s journal and <span class="highlight">Ju</span> and <span class="highlight">Inky</span>'s memories from their life as <span class="highlight">Heather</span>'s cat.</p>
+                            </li>
+                            <li>
+                                <span class="quest-point-name">Choice-Driven Counsel</span>
+                                <p class="quest-highlight-desc">Sit by the hearth with travelers, offering your guidance.</p>
+                            </li>
+                            <li>
+                                <span class="quest-point-name">Opt-In Seasonal Craft</span>
+                                <p class="quest-highlight-desc">Live through the turning year along the cut. Sow clover by the beehives in spring, harvest honey and paint Roses and Castles water cans in summer, pack moss into the yew's root hollow for a winter dormouse in autumn, and render beeswax by the wood-fired range when the canal freezes over.</p>
+                            </li>
+                            <li>
+                                <span class="quest-point-name">A Single-Location World</span>
+                                <p class="quest-highlight-desc">Explore the lock, cottage, garden, and yew canopy in depth across shifting seasons and weather—discovering how small acts of care heal both a wounded tree and the people passing through.</p>
+                            </li>
+                        </ul>
                         <p class="quest-highlight-desc">Mind every counsel you offer guests looking for guidance; what you tend (or overlook) can ricochet. Your haunting dictates whether the <span class="highlight">Lock Keep</span> spirals into a cosy whimsical haven — or an eerie graveyard of narrowboats that never made it through.</p>
                     </li>
                 </ul>
